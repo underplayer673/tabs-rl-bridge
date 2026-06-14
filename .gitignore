@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+bin/
+obj/
+downloads/
+a.c
+
+# Training/runtime artifacts
+*.pt
+*.pth
+*.onnx
+*.csv
+*.jsonl
+*.log
+*.stdout.log
+*.stderr.log
+training_metrics*.csv
+human_melee_demo*.jsonl
